@@ -1,0 +1,539 @@
+{
+  "version": 1,
+  "foods": [
+    {
+      "id": "kimchi_jjigae",
+      "name": "김치찌개",
+      "category": "korean",
+      "price": 9000,
+      "spicy_level": 2,
+      "min_party_size": 1,
+      "tags": [
+        "rice",
+        "soup"
+      ],
+      "emoji": "🍲",
+      "description": "얼큰한 국물에 밥 한 공기 뚝딱"
+    },
+    {
+      "id": "doenjang_jjigae",
+      "name": "된장찌개",
+      "category": "korean",
+      "price": 9000,
+      "spicy_level": 1,
+      "min_party_size": 1,
+      "tags": [
+        "rice",
+        "soup",
+        "vegetable"
+      ],
+      "emoji": "🍲",
+      "description": "구수하고 든든한 집밥 한 상"
+    },
+    {
+      "id": "bibimbap",
+      "name": "비빔밥",
+      "category": "korean",
+      "price": 9500,
+      "spicy_level": 1,
+      "min_party_size": 1,
+      "tags": [
+        "rice",
+        "vegetable",
+        "light"
+      ],
+      "emoji": "🍚",
+      "description": "나물 듬뿍, 고추장 쓱쓱"
+    },
+    {
+      "id": "jeyuk_bokkeum",
+      "name": "제육볶음",
+      "category": "korean",
+      "price": 10000,
+      "spicy_level": 2,
+      "min_party_size": 1,
+      "tags": [
+        "rice",
+        "meat",
+        "hearty"
+      ],
+      "emoji": "🥘",
+      "description": "매콤달달 불맛 제육에 쌈 한 입"
+    },
+    {
+      "id": "dwaeji_gukbap",
+      "name": "돼지국밥",
+      "category": "korean",
+      "price": 10000,
+      "spicy_level": 0,
+      "min_party_size": 1,
+      "tags": [
+        "rice",
+        "soup",
+        "meat",
+        "hearty"
+      ],
+      "emoji": "🍲",
+      "description": "뽀얀 국물에 부추 한 줌"
+    },
+    {
+      "id": "mul_naengmyeon",
+      "name": "물냉면",
+      "category": "korean",
+      "price": 11000,
+      "spicy_level": 0,
+      "min_party_size": 1,
+      "tags": [
+        "noodle",
+        "soup",
+        "light"
+      ],
+      "emoji": "🍜",
+      "description": "살얼음 동동 시원한 한 그릇"
+    },
+    {
+      "id": "dakgalbi",
+      "name": "닭갈비",
+      "category": "korean",
+      "price": 13000,
+      "spicy_level": 2,
+      "min_party_size": 2,
+      "tags": [
+        "meat",
+        "hearty"
+      ],
+      "emoji": "🍗",
+      "description": "철판에 볶아 먹는 매콤 닭갈비"
+    },
+    {
+      "id": "jjajangmyeon",
+      "name": "짜장면",
+      "category": "chinese",
+      "price": 7000,
+      "spicy_level": 0,
+      "min_party_size": 1,
+      "tags": [
+        "noodle",
+        "quick"
+      ],
+      "emoji": "🍜",
+      "description": "실패 없는 점심의 정석"
+    },
+    {
+      "id": "jjamppong",
+      "name": "짬뽕",
+      "category": "chinese",
+      "price": 8500,
+      "spicy_level": 3,
+      "min_party_size": 1,
+      "tags": [
+        "noodle",
+        "soup",
+        "seafood"
+      ],
+      "emoji": "🍜",
+      "description": "해물 가득 얼큰한 빨간 국물"
+    },
+    {
+      "id": "tangsuyuk",
+      "name": "탕수육",
+      "category": "chinese",
+      "price": 9000,
+      "spicy_level": 0,
+      "min_party_size": 2,
+      "tags": [
+        "meat",
+        "fried"
+      ],
+      "emoji": "🍖",
+      "description": "바삭한 튀김에 새콤달콤 소스"
+    },
+    {
+      "id": "mapo_tofu_rice",
+      "name": "마파두부밥",
+      "category": "chinese",
+      "price": 9000,
+      "spicy_level": 2,
+      "min_party_size": 1,
+      "tags": [
+        "rice",
+        "vegetable"
+      ],
+      "emoji": "🍛",
+      "description": "얼얼한 두부 소스를 밥 위에"
+    },
+    {
+      "id": "chinese_fried_rice",
+      "name": "볶음밥",
+      "category": "chinese",
+      "price": 8000,
+      "spicy_level": 0,
+      "min_party_size": 1,
+      "tags": [
+        "rice",
+        "quick"
+      ],
+      "emoji": "🍳",
+      "description": "고슬고슬 불맛 볶음밥"
+    },
+    {
+      "id": "malatang",
+      "name": "마라탕",
+      "category": "chinese",
+      "price": 12000,
+      "spicy_level": 3,
+      "min_party_size": 1,
+      "tags": [
+        "soup",
+        "vegetable"
+      ],
+      "emoji": "🌶️",
+      "description": "원하는 재료 골라 담는 얼얼함"
+    },
+    {
+      "id": "donkatsu",
+      "name": "돈카츠",
+      "category": "japanese",
+      "price": 11000,
+      "spicy_level": 0,
+      "min_party_size": 1,
+      "tags": [
+        "rice",
+        "meat",
+        "fried",
+        "hearty"
+      ],
+      "emoji": "🍱",
+      "description": "겉바속촉 두툼한 돈카츠"
+    },
+    {
+      "id": "assorted_sushi",
+      "name": "모둠초밥",
+      "category": "japanese",
+      "price": 15000,
+      "spicy_level": 0,
+      "min_party_size": 1,
+      "tags": [
+        "rice",
+        "seafood",
+        "light"
+      ],
+      "emoji": "🍣",
+      "description": "신선한 초밥 한 판으로 기분 전환"
+    },
+    {
+      "id": "tonkotsu_ramen",
+      "name": "돈코츠 라멘",
+      "category": "japanese",
+      "price": 10000,
+      "spicy_level": 0,
+      "min_party_size": 1,
+      "tags": [
+        "noodle",
+        "soup",
+        "meat"
+      ],
+      "emoji": "🍜",
+      "description": "진한 육수에 차슈 한 장"
+    },
+    {
+      "id": "udon",
+      "name": "우동",
+      "category": "japanese",
+      "price": 8000,
+      "spicy_level": 0,
+      "min_party_size": 1,
+      "tags": [
+        "noodle",
+        "soup",
+        "light",
+        "quick"
+      ],
+      "emoji": "🍜",
+      "description": "탱글한 면발에 따끈한 국물"
+    },
+    {
+      "id": "gyudon",
+      "name": "규동",
+      "category": "japanese",
+      "price": 9500,
+      "spicy_level": 0,
+      "min_party_size": 1,
+      "tags": [
+        "rice",
+        "meat",
+        "quick"
+      ],
+      "emoji": "🍚",
+      "description": "달큰한 소고기 덮밥 한 그릇"
+    },
+    {
+      "id": "kaisendon",
+      "name": "카이센동",
+      "category": "japanese",
+      "price": 16000,
+      "spicy_level": 0,
+      "min_party_size": 1,
+      "tags": [
+        "rice",
+        "seafood"
+      ],
+      "emoji": "🐟",
+      "description": "회가 듬뿍 올라간 해산물 덮밥"
+    },
+    {
+      "id": "tomato_pasta",
+      "name": "토마토 파스타",
+      "category": "western",
+      "price": 13000,
+      "spicy_level": 0,
+      "min_party_size": 1,
+      "tags": [
+        "noodle"
+      ],
+      "emoji": "🍝",
+      "description": "새콤달콤 토마토 소스 파스타"
+    },
+    {
+      "id": "cream_pasta",
+      "name": "크림 파스타",
+      "category": "western",
+      "price": 14000,
+      "spicy_level": 0,
+      "min_party_size": 1,
+      "tags": [
+        "noodle",
+        "hearty"
+      ],
+      "emoji": "🍝",
+      "description": "꾸덕한 크림 소스로 든든하게"
+    },
+    {
+      "id": "handmade_burger",
+      "name": "수제버거",
+      "category": "western",
+      "price": 11000,
+      "spicy_level": 0,
+      "min_party_size": 1,
+      "tags": [
+        "meat",
+        "hearty"
+      ],
+      "emoji": "🍔",
+      "description": "육즙 가득 두툼한 패티"
+    },
+    {
+      "id": "pizza",
+      "name": "피자",
+      "category": "western",
+      "price": 12500,
+      "spicy_level": 0,
+      "min_party_size": 2,
+      "tags": [
+        "meat",
+        "hearty"
+      ],
+      "emoji": "🍕",
+      "description": "여럿이 나눠 먹는 치즈 듬뿍 피자"
+    },
+    {
+      "id": "caesar_salad",
+      "name": "시저 샐러드",
+      "category": "western",
+      "price": 10000,
+      "spicy_level": 0,
+      "min_party_size": 1,
+      "tags": [
+        "vegetable",
+        "light"
+      ],
+      "emoji": "🥗",
+      "description": "가볍고 상큼하게 한 끼"
+    },
+    {
+      "id": "sandwich",
+      "name": "샌드위치",
+      "category": "western",
+      "price": 8000,
+      "spicy_level": 0,
+      "min_party_size": 1,
+      "tags": [
+        "light",
+        "quick"
+      ],
+      "emoji": "🥪",
+      "description": "바쁠 때 간단하게 한 손으로"
+    },
+    {
+      "id": "tteokbokki",
+      "name": "떡볶이",
+      "category": "snack",
+      "price": 6000,
+      "spicy_level": 2,
+      "min_party_size": 1,
+      "tags": [
+        "quick"
+      ],
+      "emoji": "🍢",
+      "description": "쫄깃한 떡에 달콤 매콤 소스"
+    },
+    {
+      "id": "gimbap",
+      "name": "김밥",
+      "category": "snack",
+      "price": 4000,
+      "spicy_level": 0,
+      "min_party_size": 1,
+      "tags": [
+        "rice",
+        "light",
+        "quick"
+      ],
+      "emoji": "🍙",
+      "description": "가성비 최고 든든한 한 줄"
+    },
+    {
+      "id": "ramyeon",
+      "name": "라면",
+      "category": "snack",
+      "price": 5000,
+      "spicy_level": 2,
+      "min_party_size": 1,
+      "tags": [
+        "noodle",
+        "soup",
+        "quick"
+      ],
+      "emoji": "🍜",
+      "description": "꼬들꼬들 면발에 계란 하나"
+    },
+    {
+      "id": "jjolmyeon",
+      "name": "쫄면",
+      "category": "snack",
+      "price": 7000,
+      "spicy_level": 2,
+      "min_party_size": 1,
+      "tags": [
+        "noodle",
+        "vegetable"
+      ],
+      "emoji": "🍜",
+      "description": "새콤매콤 쫄깃한 면발"
+    },
+    {
+      "id": "assorted_twigim",
+      "name": "모둠튀김",
+      "category": "snack",
+      "price": 6000,
+      "spicy_level": 0,
+      "min_party_size": 1,
+      "tags": [
+        "fried",
+        "quick"
+      ],
+      "emoji": "🍤",
+      "description": "바삭바삭 골라 먹는 튀김"
+    },
+    {
+      "id": "sundae",
+      "name": "순대",
+      "category": "snack",
+      "price": 6000,
+      "spicy_level": 0,
+      "min_party_size": 1,
+      "tags": [
+        "meat",
+        "quick"
+      ],
+      "emoji": "🌭",
+      "description": "쫀득한 순대에 소금 콕"
+    },
+    {
+      "id": "pho",
+      "name": "쌀국수",
+      "category": "asian",
+      "price": 10000,
+      "spicy_level": 0,
+      "min_party_size": 1,
+      "tags": [
+        "noodle",
+        "soup",
+        "light"
+      ],
+      "emoji": "🍜",
+      "description": "맑은 육수에 숙주 듬뿍, 속 편한 한 그릇"
+    },
+    {
+      "id": "pad_thai",
+      "name": "팟타이",
+      "category": "asian",
+      "price": 12000,
+      "spicy_level": 1,
+      "min_party_size": 1,
+      "tags": [
+        "noodle",
+        "seafood"
+      ],
+      "emoji": "🍤",
+      "description": "달콤짭짤 태국식 볶음 쌀국수"
+    },
+    {
+      "id": "indian_curry",
+      "name": "인도 커리",
+      "category": "asian",
+      "price": 13000,
+      "spicy_level": 2,
+      "min_party_size": 1,
+      "tags": [
+        "rice",
+        "hearty"
+      ],
+      "emoji": "🍛",
+      "description": "향긋한 커리에 난 한 조각"
+    },
+    {
+      "id": "nasi_goreng",
+      "name": "나시고렝",
+      "category": "asian",
+      "price": 11000,
+      "spicy_level": 1,
+      "min_party_size": 1,
+      "tags": [
+        "rice",
+        "seafood"
+      ],
+      "emoji": "🍳",
+      "description": "이국적인 인도네시아 볶음밥"
+    },
+    {
+      "id": "banh_mi",
+      "name": "반미",
+      "category": "asian",
+      "price": 8000,
+      "spicy_level": 0,
+      "min_party_size": 1,
+      "tags": [
+        "meat",
+        "light",
+        "quick"
+      ],
+      "emoji": "🥖",
+      "description": "바삭한 바게트 속 고기와 채소"
+    },
+    {
+      "id": "tom_yum_goong",
+      "name": "똠얌꿍",
+      "category": "asian",
+      "price": 14000,
+      "spicy_level": 3,
+      "min_party_size": 1,
+      "tags": [
+        "soup",
+        "seafood"
+      ],
+      "emoji": "🦐",
+      "description": "새콤 얼큰한 태국식 새우 수프"
+    }
+  ]
+}

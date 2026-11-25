@@ -1,0 +1,17 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Write|Edit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "py=\"$CLAUDE_PROJECT_DIR/.venv/Scripts/python.exe\"; [ -x \"$py\" ] || exit 0; f=$(\"$py\" -c \"import sys,json;print(json.load(sys.stdin).get('tool_input',{}).get('file_path',''))\"); case \"$f\" in *.py) r=\"$CLAUDE_PROJECT_DIR/.venv/Scripts/ruff.exe\"; [ -x \"$r\" ] && { \"$r\" check -q --fix \"$f\"; \"$r\" format -q \"$f\"; } ;; esac 2>/dev/null || true",
+            "timeout": 30,
+            "statusMessage": "ruff 정리 중..."
+          }
+        ]
+      }
+    ]
+  }
+}
